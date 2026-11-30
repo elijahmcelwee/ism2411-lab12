@@ -1,1 +1,11 @@
-# ISM2411 Lab 12 — Read a Sales CSV, Write a Cleaned
+# ISM2411 Lab 11 — Customer Dictionary & Lookup
+
+**Name:** Elijah McElwee
+
+## How to Run
+
+From this folder:
+
+```
+python3 customers.py
+```
